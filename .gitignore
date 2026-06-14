@@ -1,0 +1,47 @@
+﻿# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Build outputs
+build/
+dist/
+dist_*/
+dist_updated/
+dist_ui/
+dist_release/
+dist_debug/
+release/
+
+# Installer / binary outputs
+*.exe
+*.msi
+*.zip
+
+# PyInstaller temp files
+*.manifest
+*.toc
+*.spec.bak
+
+# Logs and local data
+*.log
+logs/
+*.db
+*.sqlite
+*.sqlite3
+data/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

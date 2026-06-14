@@ -1,0 +1,3 @@
+# Optional pricing libraries. Install only when your Python version has compatible wheels.
+QuantLib-Python
+py_vollib

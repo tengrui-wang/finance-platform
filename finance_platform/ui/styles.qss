@@ -1,0 +1,268 @@
+QMainWindow, QWidget {
+    background: #f5f7fb;
+    color: #172033;
+    font-family: "Microsoft YaHei UI", "Microsoft YaHei", "Segoe UI";
+    font-size: 13px;
+}
+
+QScrollArea {
+    border: none;
+}
+
+QScrollBar:vertical {
+    background: #edf1f7;
+    width: 10px;
+    border-radius: 5px;
+}
+
+QScrollBar::handle:vertical {
+    background: #c9d3e3;
+    min-height: 30px;
+    border-radius: 5px;
+}
+
+QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical {
+    height: 0;
+}
+
+#topCommandBar {
+    background: #ffffff;
+    border-bottom: 1px solid #d8dee9;
+}
+
+#appTitle {
+    color: #0f172a;
+    font-size: 17px;
+    font-weight: 700;
+}
+
+#currentModule {
+    color: #64748b;
+    padding-left: 12px;
+}
+
+#sidebar {
+    background: #111827;
+    border: none;
+    padding: 8px;
+}
+
+#sidebar::item {
+    border-radius: 8px;
+    margin: 2px 0;
+}
+
+#sidebar::item:selected {
+    background: transparent;
+}
+
+#sidebarItem {
+    background: transparent;
+    border-radius: 8px;
+}
+
+#sidebarItem[active="true"] {
+    background: #1d4ed8;
+}
+
+#navTitle {
+    background: transparent;
+    color: #f8fafc;
+    font-size: 15px;
+    font-weight: 750;
+}
+
+#navSubtitle {
+    background: transparent;
+    color: #aab4c5;
+    font-size: 11px;
+}
+
+#navTitle[active="true"] {
+    color: #ffffff;
+}
+
+#navSubtitle[active="true"] {
+    color: #dbeafe;
+}
+
+#card, QGroupBox {
+    background: #ffffff;
+    border: 1px solid #d8dee9;
+    border-radius: 11px;
+}
+
+QGroupBox {
+    margin-top: 12px;
+    padding: 12px;
+}
+
+QGroupBox::title {
+    color: #334155;
+    subcontrol-origin: margin;
+    left: 10px;
+    padding: 0 4px;
+}
+
+#bilingualPrimary {
+    color: #172033;
+    font-weight: 600;
+}
+
+#bilingualSecondary, #unitLabel, #panelSubtitle, #shortcutSectionSubtitle {
+    color: #6b7280;
+    font-size: 11px;
+}
+
+#compactBilingualLabel {
+    background: transparent;
+}
+
+#compactBilingualPrimary {
+    background: transparent;
+    color: #172033;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+#compactBilingualSecondary {
+    background: transparent;
+    color: #6b7280;
+    font-size: 11px;
+}
+
+#unitLabel {
+    padding-top: 1px;
+    color: #64748b;
+}
+
+#panelTitle {
+    font-size: 17px;
+    font-weight: 700;
+}
+
+QLineEdit, QTextEdit, QTableWidget, QComboBox {
+    background: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    padding: 6px;
+}
+
+QLineEdit:focus, QTextEdit:focus, QComboBox:focus {
+    border: 1px solid #2563eb;
+}
+
+QPushButton {
+    background: #eef2f7;
+    color: #1f2937;
+    border: 1px solid #d4dce8;
+    border-radius: 7px;
+    padding: 7px 11px;
+}
+
+QPushButton:hover {
+    background: #e3e9f2;
+}
+
+#primaryActionButton {
+    background: #2563eb;
+    color: #ffffff;
+    border: 1px solid #1d4ed8;
+    font-weight: 700;
+    padding: 8px 16px;
+}
+
+#primaryActionButton:hover {
+    background: #1d4ed8;
+}
+
+#secondaryButton, #statusButton {
+    background: #eef2f7;
+    color: #334155;
+}
+
+#shortcutContainer {
+    background: #ffffff;
+    border-top: 1px solid #d8dee9;
+}
+
+#shortcutTitle, #shortcutSectionTitle {
+    color: #172033;
+    font-weight: 700;
+}
+
+#shortcutRestoreBar {
+    background: #ffffff;
+    border-top: 1px solid #d8dee9;
+}
+
+#digitKey {
+    background: #ffffff;
+    color: #111827;
+    border: 1px solid #cbd5e1;
+    font-family: "Segoe UI", "Microsoft YaHei UI";
+    font-weight: 650;
+}
+
+#digitKey:hover {
+    background: #f1f5f9;
+}
+
+#operatorKey {
+    background: #f8fafc;
+    color: #1f2937;
+    border: 1px solid #cbd5e1;
+    font-weight: 650;
+}
+
+#operatorKey:hover {
+    background: #e5eaf1;
+}
+
+#actionKey {
+    background: #fff7ed;
+    color: #9a3412;
+    border: 1px solid #fed7aa;
+    font-weight: 650;
+}
+
+#variableKey {
+    background: #2563eb;
+    color: #ffffff;
+    border: 1px solid #1d4ed8;
+    font-weight: 700;
+    min-width: 64px;
+    min-height: 42px;
+    padding: 0 12px;
+}
+
+#resultText {
+    font-family: Consolas, "Microsoft YaHei UI";
+    font-size: 14px;
+}
+
+#rightPanel {
+    background: #f5f7fb;
+}
+
+#bottomPanel::title {
+    background: #e9eef6;
+    padding: 6px;
+}
+
+#emptyState {
+    color: #64748b;
+    font-size: 14px;
+}
+
+QSplitter::handle {
+    background: #d8dee9;
+}
+
+QSplitter::handle:horizontal {
+    width: 5px;
+}
+
+QSplitter::handle:vertical {
+    height: 5px;
+}
